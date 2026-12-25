@@ -22,5 +22,3 @@
   <a href="https://www.linkedin.com/in/ghulam-mohyuddin-047408371/"><strong>LinkedIn</strong></a> •
   <a href="https://github.com/ghulammohyuddin-coder"><strong>GitHub</strong></a>
 </p>
-ta systems that don't just analyze — they think."</em></strong>
-</p>
